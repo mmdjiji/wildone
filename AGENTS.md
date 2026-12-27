@@ -1,8 +1,8 @@
-# 用 AI Agent 烧录 Wildone 控制器
+# 用 AI Agent 烧录 Wildone Nipple Dome 第三方控制器
 
 用支持本地终端和 USB 串口访问的 AI Agent 打开仓库根目录。用数据线连接控制器，然后发送这段话。
 
-> 请按 AGENTS.md 帮我编译并烧录当前仓库的 Wildone 固件。先确认 ESP-IDF 版本、芯片和串口，写入后检查启动日志，告诉我是否出现 Advertising UFO-TW。
+> 请按 AGENTS.md 帮我编译并烧录当前仓库的 Wildone Nipple Dome 第三方控制器固件。先确认 ESP-IDF 版本、芯片和串口，写入后检查启动日志，告诉我是否出现 Advertising UFO-TW。
 
 如果已经知道串口，可以在请求里补上端口名，例如 `COM5`。如果 Agent 无法区分多个设备，按提示拔插一次控制器，让它对比端口变化。
 

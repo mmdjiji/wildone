@@ -1,6 +1,6 @@
-# Wildone 第三方控制器
+# Wildone Nipple Dome 第三方控制器
 
-由于 Wildone 的官方控制器非常难用，包括但不限于容易发热，续航短，且不支持蓝牙控制（有群友提到双人玩耍或外出佩戴需要此功能），所以提出了这个项目，为方便对固件进行DIY，现在开源出来方便大家烧录，本仓库配备了AGENTS.md，用USB插上控制器，直接用AI打开文件夹后让AI修改/烧录就可以了。
+由于 Wildone Nipple Dome 的官方控制器非常难用，包括但不限于容易发热，续航短，且不支持蓝牙控制（有群友提到双人玩耍或外出佩戴需要此功能），所以提出了这个项目，为方便对固件进行DIY，现在开源出来方便大家烧录，本仓库配备了AGENTS.md，用USB插上控制器，直接用AI打开文件夹后让AI修改/烧录就可以了。
 
 | 控制器实物 | 连接示例 |
 | --- | --- |
@@ -20,7 +20,7 @@
 
 ## 购买
 
-<a href="docs/images/xianyu.jpg"><img src="docs/images/xianyu.jpg" width="360" alt="Wildone 第三方控制器闲鱼商品海报和二维码"></a>
+<a href="docs/images/xianyu.jpg"><img src="docs/images/xianyu.jpg" width="360" alt="Wildone Nipple Dome 第三方控制器闲鱼商品海报和二维码"></a>
 
 ## License
 
