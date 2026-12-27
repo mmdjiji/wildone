@@ -1,0 +1,47 @@
+menu "Dual DRV8837 motor controller"
+    config MOTOR_A_IN1
+        int "Motor A IN1 GPIO"
+        range 0 10
+        default 3
+    config MOTOR_A_IN2
+        int "Motor A IN2 GPIO"
+        range 0 10
+        default 4
+    config MOTOR_A_SLEEP
+        int "Motor A nSLEEP GPIO"
+        range 0 10
+        default 5
+    config MOTOR_B_IN1
+        int "Motor B IN1 GPIO"
+        range 0 10
+        default 6
+    config MOTOR_B_IN2
+        int "Motor B IN2 GPIO"
+        range 0 10
+        default 7
+    config MOTOR_B_SLEEP
+        int "Motor B nSLEEP GPIO"
+        range 0 10
+        default 10
+    config MOTOR_PWM_HZ
+        int "PWM frequency (Hz), 10-bit resolution"
+        range 1000 30000
+        default 20000
+    config MOTOR_REVERSE_COAST_MS
+        int "Coast interval before changing direction (ms)"
+        range 20 5000
+        default 100
+        help
+            Electrical transition guard. The application must allow enough
+            time for its motor and load to stop before reversing.
+    config CONTROL_BUTTON_GPIO
+        int "Control button GPIO"
+        range 0 10
+        default 9
+        help
+            Default: BOOT button on GPIO9, active low. Must not share a motor pin.
+    config CONTROL_BUTTON_ACTIVE_LEVEL
+        int "Control button pressed level"
+        range 0 1
+        default 0
+endmenu
